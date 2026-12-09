@@ -43,7 +43,14 @@ Both workflows share a similar API: border removal, edge removal, malfunction de
 
 ## Installation
 
-Install directly from GitHub:
+The PyPI distribution name is `blade_spatial`; the Python import remains
+`artifactsRemoval`. After the first PyPI release, install with:
+
+```bash
+python -m pip install blade_spatial
+```
+
+Until that release is published, install directly from GitHub:
 
 ```
 pip install git+https://github.com/KummerfeldLab/BLADE.git
@@ -147,5 +154,16 @@ for step in history:
 
 ## Packaging notes
 
-- The package installs as `artifactsRemoval` and exports both `Artifact_remove` and `Artifact_remove_HD`.
+- The distribution installs as `blade_spatial`; import `artifactsRemoval` to access `Artifact_remove` and `Artifact_remove_HD`.
 - Ensure `pyarrow` is installed when working with Parquet position files in Visium HD data.
+- Repository-only sample data and exploratory scripts are not a supported installed-data API.
+
+## Releases and download statistics
+
+See [the release guide](https://github.com/KummerfeldLab/BLADE/blob/main/docs/RELEASING.md)
+for TestPyPI, PyPI Trusted Publishing, and persistent daily download statistics.
+The metrics workflow is enabled after the first production release.
+
+## License
+
+MIT; see [LICENSE](https://github.com/KummerfeldLab/BLADE/blob/main/LICENSE).

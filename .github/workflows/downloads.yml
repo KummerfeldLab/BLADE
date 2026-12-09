@@ -1,0 +1,40 @@
+name: Archive PyPI downloads
+on:
+  schedule:
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: download-metrics
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'KummerfeldLab/BLADE' && vars.PYPI_METRICS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Open persistent metrics branch
+        run: |
+          cp scripts/collect_downloads.py "$RUNNER_TEMP/collect_downloads.py"
+          if git show-ref --verify --quiet refs/remotes/origin/download-metrics; then
+            git switch --track origin/download-metrics
+          else
+            git switch --orphan download-metrics
+          fi
+      - name: Fetch and merge daily counts
+        run: python "$RUNNER_TEMP/collect_downloads.py" --package blade_spatial --output-dir metrics
+      - name: Persist history
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add metrics/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive daily PyPI download statistics'
+            git push origin HEAD:download-metrics
+          fi

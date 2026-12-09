@@ -1,0 +1,10 @@
+include README.md
+include LICENSE
+include pyproject.toml
+include setup.py
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include docs *.md
+prune artifactsRemoval/data
+global-exclude .DS_Store
+global-exclude *.py[cod]
