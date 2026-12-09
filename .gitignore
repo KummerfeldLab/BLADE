@@ -2,3 +2,9 @@ __pycache__/
 .ipynb_checkpoints
 cache/
 old_ver/
+dist/
+build/
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
