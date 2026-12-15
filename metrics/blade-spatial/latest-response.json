@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T03:52:25.270583+00:00",
+  "fetched_at": "2026-12-15T10:10:37.837978+00:00",
   "response": {
     "data": [
       {
@@ -21,6 +21,11 @@
         "category": "without_mirrors",
         "date": "2026-12-12",
         "downloads": 7
+      },
+      {
+        "category": "without_mirrors",
+        "date": "2026-12-14",
+        "downloads": 5
       }
     ],
     "package": "blade-spatial",
