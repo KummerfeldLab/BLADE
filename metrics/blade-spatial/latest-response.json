@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T19:08:57.727966+00:00",
+  "fetched_at": "2026-12-24T18:56:58.212534+00:00",
   "response": {
     "data": [
       {
@@ -55,6 +55,11 @@
       {
         "category": "without_mirrors",
         "date": "2026-12-22",
+        "downloads": 2
+      },
+      {
+        "category": "without_mirrors",
+        "date": "2026-12-23",
         "downloads": 2
       }
     ],
