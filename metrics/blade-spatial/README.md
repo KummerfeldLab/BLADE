@@ -4,12 +4,12 @@ Source: https://pypistats.org/packages/blade-spatial
 
 Known mirrors excluded. Downloads are not unique users.
 
-Latest available date: 2026-12-28
+Latest available date: 2026-12-31
 
 | Window ending on latest available date | Downloads | Coverage |
 | --- | ---: | --- |
-| Last 7 days | 11 | 7/7 days |
-| Last 30 days | Incomplete | 17/30 days |
+| Last 7 days | Incomplete | 5/7 days |
+| Last 30 days | Incomplete | 18/30 days |
 
-Archived period: 2026-12-09 through 2026-12-28 (17 of 20 dates).
-Archived observed total: 152. This is not an all-time total.
+Archived period: 2026-12-09 through 2026-12-31 (18 of 23 dates).
+Archived observed total: 153. This is not an all-time total.
